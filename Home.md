@@ -77,3 +77,13 @@ This file should contain basic information about package and how to install/upda
 4. Replace all remaining occurrences of `xx` with your language code.
 
 It may be also a good idea to translate this to your language.
+
+## Publishing package on Packagist
+
+In order to make your package visible by Composer, you need to publish it on [Packagist](https://packagist.org/). You can submit new package [here](https://packagist.org/packages/submit) (you may need to log in using using GitHub), just paste URL to GitHub repository with your language pack and press "Check" button. If detected name of package is correct, you can submit it using "Submit" button.
+
+
+[![](https://i.rob006.net/78ff64ff.png)](https://i.rob006.net/78ff64ff.png)
+
+That's it, your package should be recognized by Composer, but you still need to make some translations and tag stable release in order to make is usable.
+
