@@ -38,7 +38,7 @@ First, replace `Robert Korulczyk <robert@korulczyk.pl>` in `LICENSE` file by you
 
 Find square icon in SVG format for your language and save it as `icon.svg` in root of your repository. You should be able to use one of [these flags](https://github.com/joielechong/iso-country-flags-svg-collection/tree/master/svg/country-squared).
 
-On GitHub you can upload files using Add file -> Upload files option.
+On GitHub you can upload files using "Add file" -> "Upload files" option.
 
 [![](https://i.rob006.net/345c532a.png)](https://i.rob006.net/345c532a.png)
 
