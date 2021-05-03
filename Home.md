@@ -1,6 +1,6 @@
 This guide describes how to use this template. But before you create new language pack, make sure that there are no existing and maintained language packs for your language - there is no point in creating multiple concurrent language pack for the same language, it is better to focus on creating one complete language pack.
 
-## Creating GitHub repository
+## 1. Creating GitHub repository
 
 Language packs are [Composer](https://getcomposer.org/) packages. In order to create such package, you need to create git repository (usually hosted on GitHub). You can do this by clicking "Use this template" button in [this repository](https://github.com/rob006-software/flarum-lang-template).
 
@@ -12,7 +12,7 @@ As repository name you can use format `flarum-lang-xxish`, where `xxish` is text
 
 Now you have your git repository with basic template files.
 
-## Template adjustments
+## 2. Template adjustments
 
 After creating repository from template, you need to edit some files to adjust template for your extensions. There are some conventions that may help you find string that need to be adjusted:
 
@@ -24,13 +24,15 @@ Cloning repository locally and using some IDE may be the most convenient way of 
 
 [![](https://i.rob006.net/81b1f54b.png)](https://i.rob006.net/81b1f54b.png)
 
+Bellow you can find detailed instruction which files and how should be adjusted.
 
-### `LICENSE`
+
+### 2.1. `LICENSE`
 
 First, replace `Robert Korulczyk <robert@korulczyk.pl>` in `LICENSE` file by your name and email. You can skip email part if you don't want to share your email in this way - your name or nick should be enough.
 
 
-### `icon.svg`
+### 2.2. `icon.svg`
 
 Find square icon in SVG format for your language and save it as `icon.svg` in root of your repository. You should be able to use one of [these flags](https://github.com/joielechong/iso-country-flags-svg-collection/tree/master/svg/country-squared).
 
@@ -39,7 +41,7 @@ On GitHub you can upload files using Add file -> Upload files option.
 [![](https://i.rob006.net/345c532a.png)](https://i.rob006.net/345c532a.png)
 
 
-### `locale/config.js`
+### 2.3. `locale/config.js`
 
 This file should contain [dayjs](https://github.com/iamkun/dayjs) translations. Fortunately dayjs is already translated for most of languages. If you can find your language [here](https://github.com/iamkun/dayjs/tree/dev/src/locale), you can use these translations in your language pack. In order to do this, you should:
 
@@ -49,8 +51,8 @@ This file should contain [dayjs](https://github.com/iamkun/dayjs) translations. 
 As a result file should look similar to [this](https://github.com/rob006-software/flarum-lang-polish/blob/v0.4.9/locale/config.js).
 
 
-### `composer.json`
+### 2.4. `composer.json`
 
 
-### `README.md`
+### 2.5. `README.md`
 
