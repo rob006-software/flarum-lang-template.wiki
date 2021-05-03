@@ -78,7 +78,7 @@ This file should contain basic information about package and how to install/upda
 
 It may be also a good idea to translate this to your language.
 
-## Publishing package on Packagist
+## 3. Publishing package on Packagist
 
 In order to make your package visible by Composer, you need to publish it on [Packagist](https://packagist.org/). You can submit new package [here](https://packagist.org/packages/submit) (you may need to log in using using GitHub), just paste URL to GitHub repository with your language pack and press "Check" button. If detected name of package is correct, you can submit it using "Submit" button.
 
@@ -86,4 +86,20 @@ In order to make your package visible by Composer, you need to publish it on [Pa
 [![](https://i.rob006.net/78ff64ff.png)](https://i.rob006.net/78ff64ff.png)
 
 That's it, your package should be recognized by Composer, but you still need to make some translations and tag stable release in order to make is usable.
+
+## 4. Translation
+
+The most convenient way of translating Flarum is to use [Weblate](https://weblate.rob006.net/projects/flarum/). Follow [these instructions](https://github.com/rob006-software/flarum-translations/wiki/How-to-start) in order to integrate your language pack with Weblate. After this bot will automatically commit translations to your repository. It will also update list of translated extensions in `README.md`.
+
+## 5. Release
+
+By default Composer only installs stable releases of packages. After you made some translations (you don't need to translate everything - even partial translation is better than nothing) you can create such release on GitHub in "Releases" section.
+
+[![](https://i.rob006.net/1cd19459.png)](https://i.rob006.net/1cd19459.png)
+
+Only one field is required in form for creating new release: "Tag version". It is a good practice to follow [semver](https://semver.org/) rule while naming your releases. If you're not sure how to start, you can name your first release as `v0.1.0` and increase last number for each next release (as `v0.1.1`, `v0.1.2`, ... `v0.1.42`, ... `v0.1.123`, etc). You may also fill description field and describe changes made in this release. After you press "Publish release", new release is created and Packagist should detect it short after that. 
+
+[![](https://i.rob006.net/0ff2047a.png)](https://i.rob006.net/0ff2047a.png)
+
+Now your language pack is ready to use - `composer require` command described in README of your package should install your extension. Just remember to tag new release after you made some changes in translations - by default Composer installs only releases, so your changes may be ignored until you create new release with them.
 
