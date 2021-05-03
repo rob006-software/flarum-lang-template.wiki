@@ -1,5 +1,7 @@
 This guide describes how to use this template. But before you create new language pack, make sure that there are no existing and maintained language packs for your language - there is no point in creating multiple concurrent language pack for the same language, it is better to focus on creating one complete language pack.
 
+This guide will assume that you will use [Weblate](https://github.com/rob006-software/flarum-translations) for translation. While you can use this template without Weblate, this guide will not cover this use case.
+
 ## 1. Creating GitHub repository
 
 Language packs are [Composer](https://getcomposer.org/) packages. In order to create such package, you need to create git repository (usually hosted on GitHub). You can do this by clicking "Use this template" button in [this repository](https://github.com/rob006-software/flarum-lang-template).
@@ -53,6 +55,25 @@ As a result file should look similar to [this](https://github.com/rob006-softwar
 
 ### 2.4. `composer.json`
 
+`composer.json` is a [JSON](https://en.wikipedia.org/wiki/JSON) file containing your Composer package meta data. You need to follow JSON format rules while editing this file, since JSON does not forgive any minor mistakes (like trailing comma) and [Packagist](https://packagist.org/) will reject any package with invalid JSON. You may use [this tool](https://jsonformatter.curiousconcept.com/) to validate and automatically fix some minor mistakes.
+
+Fields you should edit:
+
+1. `name` - this is full name of your package. It contains vendor name and project name separated by `/` - this name will be used while installing or updating your extension. You need to replace `xxish` by lowercased textual name of your language, and `yourname` by  your vendor name.  The name must be lowercased and consist of words separated by `-`, `.` or `_`. While it is not necessary, it is good to keep your vendor name in sync with your GitHub username. It also needs to be unique - Packagist will not allow you to publish package with vendor name, that is already used by someone else - you may want to use [search](https://packagist.org/) to ensure that name you pick is available.
+2. `description` - replace `Xxish` with textual name of your language.
+3. `homepage` - replace it with link to your GitHub repository. 
+4. `authors` - replace available fields with information about you. You can remove `email` and `homepage` sections if you don't want to share these information, but remember to remove trailing comma from last element in this array. You may also link to your GitHub profile as `homepage`.
+5. `support` - adjust URLs to link to your GitHub repository.
+6. `extra` - replace `Xxish` by textual name of your language, and `xx` with language code. You can also fill `flagrow.discuss` with link to discussion about your language pack on [official forum](https://discuss.flarum.org/) (you can fill that field later - you need to publish package first before you will be able to announce it on forum).
+
 
 ### 2.5. `README.md`
 
+This file should contain basic information about package and how to install/update it. In order to adjust this file:
+
+1. Remove everything above `---------` line (including line itself).
+2. Replace all occurrences of `Xxish` with capitalized textual name of your language (like `Polish` or `English`).
+3. Replace all occurrences of `yourname/flarum-lang-xxish` with your package name (`name` field from `composer.json`).
+4. Replace all remaining occurrences of `xx` with your language code.
+
+It may be also a good idea to translate this to your language.
