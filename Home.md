@@ -78,6 +78,7 @@ This file should contain basic information about package and how to install/upda
 
 It may be also a good idea to translate this to your language.
 
+
 ## 3. Publishing package on Packagist
 
 In order to make your package visible by Composer, you need to publish it on [Packagist](https://packagist.org/). You can submit new package [here](https://packagist.org/packages/submit) (you may need to log in using using GitHub), just paste URL to GitHub repository with your language pack and press "Check" button. If detected name of package is correct, you can submit it using "Submit" button.
@@ -87,9 +88,13 @@ In order to make your package visible by Composer, you need to publish it on [Pa
 
 That's it, your package should be recognized by Composer, but you still need to make some translations and tag stable release in order to make is usable.
 
+
 ## 4. Translation
 
 The most convenient way of translating Flarum is to use [Weblate](https://weblate.rob006.net/projects/flarum/). Follow [these instructions](https://github.com/rob006-software/flarum-translations/wiki/How-to-start) in order to integrate your language pack with Weblate. After this bot will automatically commit translations to your repository. It will also update list of translated extensions in `README.md`.
+
+> Hint: `validation` component contains translations for Laravel validation. You can use translations from [Laravel Lang repository](https://github.com/Laravel-Lang/lang/tree/8.1.3/src) to simplify translation of these messages.
+
 
 ## 5. Release
 
